@@ -1,8 +1,8 @@
 ## Strategic Writing
 
-This is the source code for http://strategicwriting.club, the course website for **IXG-5800-A Thesis 1: Thinking: Section 3: Strategic Writing**. [Nicole Fenton](http://nicolefenton.com) teaches this 5-week course in the [MFA Interaction Design Program](http://interactiondesign.sva.edu/curriculum/mfa-program) at the School of Visual Arts.
+This is the source code for http://strategicwriting.club, the course website for **IXG-5800-A Thesis 1: Thinking: Section 3: Strategic Writing**. [Nicole Fenton](https://nicolefenton.com) teaches this 5-week course in the [MFA Interaction Design Program](https://interactiondesign.sva.edu/curriculum/mfa-program) at the School of Visual Arts.
 
-The site is published with [Jekyll](https://jekyllrb.com/) and the [Hyde theme](http://hyde.getpoole.com) by Mark Otto.
+The site is published with [Jekyll](https://jekyllrb.com/) and the [Hyde theme](https://hyde.getpoole.com) by Mark Otto.
 
 ### License
 
